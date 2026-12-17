@@ -143,9 +143,3 @@ The project is based on the MIT-licensed work of Baraa Khatib Salkini. These par
 - The data catalog and naming rules, rewritten, and the Mermaid diagrams in this file.
 
 The cleaning rules in `05_load_silver.sql` and the Gold views follow the original project.
-
-## Credits and license
-
-Original project: [DataWithBaraa/sql-data-warehouse-project](https://github.com/DataWithBaraa/sql-data-warehouse-project) by Baraa Khatib Salkini, released under the MIT license. The datasets come from that project.
-
-This repository is released under the [MIT License](LICENSE). It keeps the original copyright notice, as the license requires.
